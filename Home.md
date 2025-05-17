@@ -18,3 +18,7 @@ PawPals — это сайт, где владельцы питомцев могу
 1. **Авторизация** – Встроенная система авторизации Supabase
 2. **Личный кабинет** – редактирование профиля, управление питомцами
 3. **База данных** – Supabase
+
+## Макет Figma
+
+https://www.figma.com/design/iIH0w3FGlL2R6RFVCdwVm7/PawPals?node-id=0-1&t=W5wG2G1hbp8teh1R-1
